@@ -1,0 +1,2306 @@
+[
+  {
+    "code": "B0.35.25",
+    "rgb": "rgb(133, 54, 67)",
+    "hex": "#853643",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B9.42.20",
+    "rgb": "rgb(114, 47, 46)",
+    "hex": "#722F2E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B9.54.22",
+    "rgb": "rgb(134, 42, 46)",
+    "hex": "#862A2E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A5.35.32",
+    "rgb": "rgb(152, 67, 86)",
+    "hex": "#984356",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B8.56.27",
+    "rgb": "rgb(153, 40, 44)",
+    "hex": "#99282C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B6.51.30",
+    "rgb": "rgb(163, 46, 57)",
+    "hex": "#A32E39",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A5.26.48",
+    "rgb": "rgb(193, 109, 126)",
+    "hex": "#C16D7E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B6.50.40",
+    "rgb": "rgb(194, 63, 75)",
+    "hex": "#C23F4B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B8.35.45",
+    "rgb": "rgb(190, 91, 89)",
+    "hex": "#BE5B59",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A3.23.60",
+    "rgb": "rgb(224, 137, 156)",
+    "hex": "#E0899C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B1.29.54",
+    "rgb": "rgb(219, 118, 128)",
+    "hex": "#DB7680",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B7.22.60",
+    "rgb": "rgb(222, 142, 137)",
+    "hex": "#DE8E89",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A7.12.73",
+    "rgb": "rgb(236, 184, 190)",
+    "hex": "#ECB8BE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B2.20.70",
+    "rgb": "rgb(244, 166, 168)",
+    "hex": "#F4A6A8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C1.20.67",
+    "rgb": "rgb(238, 161, 151)",
+    "hex": "#EEA197",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A1.05.77",
+    "rgb": "rgb(230, 206, 208)",
+    "hex": "#E6CED0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B2.10.80",
+    "rgb": "rgb(249, 206, 205)",
+    "hex": "#F9CECD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C0.07.82",
+    "rgb": "rgb(246, 214, 207)",
+    "hex": "#F6D6CF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A3.03.82",
+    "rgb": "rgb(239, 223, 223)",
+    "hex": "#EFDFDF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "BN.03.87",
+    "rgb": "rgb(243, 231, 228)",
+    "hex": "#F3E7E4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C0.03.86",
+    "rgb": "rgb(247, 231, 227)",
+    "hex": "#F7E7E3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "AN.01.86",
+    "rgb": "rgb(235, 229, 229)",
+    "hex": "#EBE5E5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "BN.01.87",
+    "rgb": "rgb(238, 231, 229)",
+    "hex": "#EEE7E5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "BN.01.84",
+    "rgb": "rgb(237, 228, 226)",
+    "hex": "#EDE4E2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.90",
+    "rgb": "rgb(235, 234, 232)",
+    "hex": "#EBEAE8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "CN.00.85",
+    "rgb": "rgb(234, 232, 229)",
+    "hex": "#EAE8E5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "CN.00.88",
+    "rgb": "rgb(236, 233, 231)",
+    "hex": "#ECE9E7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "AN.01.80",
+    "rgb": "rgb(219, 215, 213)",
+    "hex": "#DBD7D5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "CN.02.81",
+    "rgb": "rgb(230, 218, 214)",
+    "hex": "#E6DAD6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C9.03.77",
+    "rgb": "rgb(219, 204, 198)",
+    "hex": "#DBCCC6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "AN.02.76",
+    "rgb": "rgb(214, 204, 202)",
+    "hex": "#D6CCCA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "BN.02.77",
+    "rgb": "rgb(216, 207, 205)",
+    "hex": "#D8CFCD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C0.04.78",
+    "rgb": "rgb(227, 207, 203)",
+    "hex": "#E3CFCB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ZN.02.73",
+    "rgb": "rgb(205, 194, 196)",
+    "hex": "#CDC2C4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "BN.02.72",
+    "rgb": "rgb(201, 191, 189)",
+    "hex": "#C9BFBD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C2.06.68",
+    "rgb": "rgb(203, 179, 173)",
+    "hex": "#CBB3AD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A4.04.63",
+    "rgb": "rgb(182, 165, 166)",
+    "hex": "#B6A5A6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B5.05.52",
+    "rgb": "rgb(155, 137, 135)",
+    "hex": "#9B8987",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C3.12.54",
+    "rgb": "rgb(177, 139, 131)",
+    "hex": "#B18B83",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A4.07.48",
+    "rgb": "rgb(151, 127, 130)",
+    "hex": "#977F82",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B2.10.40",
+    "rgb": "rgb(133, 104, 106)",
+    "hex": "#85686A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C3.16.38",
+    "rgb": "rgb(136, 98, 90)",
+    "hex": "#88625A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A5.15.27",
+    "rgb": "rgb(107, 74, 80)",
+    "hex": "#6B4A50",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B2.10.30",
+    "rgb": "rgb(107, 82, 83)",
+    "hex": "#6B5253",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C5.27.28",
+    "rgb": "rgb(121, 73, 63)",
+    "hex": "#79493F",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "A6.25.05",
+    "rgb": "rgb(68, 37, 41)",
+    "hex": "#442529",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "B0.18.12",
+    "rgb": "rgb(72, 46, 50)",
+    "hex": "#482E32",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C0.23.18",
+    "rgb": "rgb(90, 55, 50)",
+    "hex": "#5A3732",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C8.51.39",
+    "rgb": "rgb(174, 81, 56)",
+    "hex": "#AE5138",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E0.60.50",
+    "rgb": "rgb(205, 111, 39)",
+    "hex": "#CD6F27",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.58.54",
+    "rgb": "rgb(200, 134, 38)",
+    "hex": "#C88626",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "C6.49.48",
+    "rgb": "rgb(211, 83, 56)",
+    "hex": "#D35338",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E2.52.57",
+    "rgb": "rgb(221, 136, 58)",
+    "hex": "#DD883A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.56.62",
+    "rgb": "rgb(227, 153, 49)",
+    "hex": "#E39931",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D0.39.55",
+    "rgb": "rgb(221, 123, 89)",
+    "hex": "#DD7B59",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E4.32.68",
+    "rgb": "rgb(230, 169, 111)",
+    "hex": "#E6A96F",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.55.70",
+    "rgb": "rgb(254, 169, 58)",
+    "hex": "#FEA93A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D2.30.70",
+    "rgb": "rgb(244, 164, 129)",
+    "hex": "#F4A481",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.25.75",
+    "rgb": "rgb(238, 191, 139)",
+    "hex": "#EEBF8B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E9.41.74",
+    "rgb": "rgb(253, 186, 97)",
+    "hex": "#FDBA61",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D2.15.75",
+    "rgb": "rgb(243, 192, 169)",
+    "hex": "#F3C0A9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.20.80",
+    "rgb": "rgb(246, 206, 162)",
+    "hex": "#F6CEA2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F0.24.80",
+    "rgb": "rgb(253, 210, 155)",
+    "hex": "#FDD29B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D6.10.80",
+    "rgb": "rgb(242, 212, 194)",
+    "hex": "#F2D4C2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E8.10.85",
+    "rgb": "rgb(246, 224, 201)",
+    "hex": "#F6E0C9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F2.15.85",
+    "rgb": "rgb(254, 225, 188)",
+    "hex": "#FEE1BC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D6.05.85",
+    "rgb": "rgb(239, 220, 210)",
+    "hex": "#EFDCD2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E6.05.85",
+    "rgb": "rgb(244, 232, 218)",
+    "hex": "#F4E8DA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F1.07.87",
+    "rgb": "rgb(245, 230, 209)",
+    "hex": "#F5E6D1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D7.03.85",
+    "rgb": "rgb(243, 231, 222)",
+    "hex": "#F3E7DE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "EN.01.85",
+    "rgb": "rgb(238, 231, 225)",
+    "hex": "#EEE7E1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E5.03.86",
+    "rgb": "rgb(239, 229, 220)",
+    "hex": "#EFE5DC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "DN.01.89",
+    "rgb": "rgb(237, 232, 227)",
+    "hex": "#EDE8E3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "EN.02.87",
+    "rgb": "rgb(242, 236, 229)",
+    "hex": "#F2ECE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "EN.02.90",
+    "rgb": "rgb(245, 238, 229)",
+    "hex": "#F5EEE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "CN.02.82",
+    "rgb": "rgb(229, 217, 212)",
+    "hex": "#E5D9D4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E0.03.82",
+    "rgb": "rgb(227, 220, 212)",
+    "hex": "#E3DCD4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E7.05.80",
+    "rgb": "rgb(230, 217, 204)",
+    "hex": "#E6D9CC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D6.04.78",
+    "rgb": "rgb(225, 210, 202)",
+    "hex": "#E1D2CA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E3.04.77",
+    "rgb": "rgb(217, 206, 196)",
+    "hex": "#D9CEC4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E7.07.79",
+    "rgb": "rgb(227, 209, 191)",
+    "hex": "#E3D1BF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D8.06.74",
+    "rgb": "rgb(214, 194, 183)",
+    "hex": "#D6C2B7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E3.07.69",
+    "rgb": "rgb(197, 181, 167)",
+    "hex": "#C5B5A7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E7.12.72",
+    "rgb": "rgb(215, 190, 163)",
+    "hex": "#D7BEA3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D2.15.55",
+    "rgb": "rgb(180, 141, 124)",
+    "hex": "#B48D7C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E0.10.60",
+    "rgb": "rgb(181, 159, 145)",
+    "hex": "#B59F91",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E7.18.65",
+    "rgb": "rgb(201, 168, 135)",
+    "hex": "#C9A887",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D0.22.41",
+    "rgb": "rgb(151, 104, 86)",
+    "hex": "#976856",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D8.12.43",
+    "rgb": "rgb(140, 117, 103)",
+    "hex": "#8C7567",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E4.22.49",
+    "rgb": "rgb(163, 128, 97)",
+    "hex": "#A38061",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D2.40.30",
+    "rgb": "rgb(134, 72, 51)",
+    "hex": "#864833",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D6.17.33",
+    "rgb": "rgb(118, 91, 77)",
+    "hex": "#765B4D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E5.25.31",
+    "rgb": "rgb(112, 86, 62)",
+    "hex": "#70563E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D0.20.26",
+    "rgb": "rgb(106, 74, 62)",
+    "hex": "#6A4A3E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "D7.18.18",
+    "rgb": "rgb(78, 61, 52)",
+    "hex": "#4E3D34",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "E4.15.25",
+    "rgb": "rgb(90, 74, 61)",
+    "hex": "#5A4A3D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F1.57.62",
+    "rgb": "rgb(221, 156, 44)",
+    "hex": "#DD9C2C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F4.67.63",
+    "rgb": "rgb(219, 160, 0)",
+    "hex": "#DBA000",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.42.60",
+    "rgb": "rgb(195, 158, 75)",
+    "hex": "#C39E4B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F2.64.70",
+    "rgb": "rgb(248, 175, 28)",
+    "hex": "#F8AF1C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F5.72.71",
+    "rgb": "rgb(245, 183, 0)",
+    "hex": "#F5B700",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.35.68",
+    "rgb": "rgb(215, 180, 104)",
+    "hex": "#D7B468",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.40.80",
+    "rgb": "rgb(255, 207, 110)",
+    "hex": "#FFCF6E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.55.75",
+    "rgb": "rgb(249, 193, 59)",
+    "hex": "#F9C13B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F8.29.75",
+    "rgb": "rgb(230, 199, 128)",
+    "hex": "#E6C780",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.30.80",
+    "rgb": "rgb(251, 211, 136)",
+    "hex": "#FBD388",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F8.39.78",
+    "rgb": "rgb(246, 207, 108)",
+    "hex": "#F6CF6C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F8.25.77",
+    "rgb": "rgb(232, 204, 141)",
+    "hex": "#E8CC8D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.24.83",
+    "rgb": "rgb(254, 223, 161)",
+    "hex": "#FEDFA1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.31.84",
+    "rgb": "rgb(254, 224, 137)",
+    "hex": "#FEE089",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F9.18.82",
+    "rgb": "rgb(242, 220, 170)",
+    "hex": "#F2DCAA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F5.09.86",
+    "rgb": "rgb(250, 235, 209)",
+    "hex": "#FAEBD1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G1.20.86",
+    "rgb": "rgb(251, 229, 173)",
+    "hex": "#FBE5AD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.12.83",
+    "rgb": "rgb(240, 225, 191)",
+    "hex": "#F0E1BF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.05.88",
+    "rgb": "rgb(247, 240, 223)",
+    "hex": "#F7F0DF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G2.12.87",
+    "rgb": "rgb(247, 233, 197)",
+    "hex": "#F7E9C5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G8.06.90",
+    "rgb": "rgb(246, 241, 222)",
+    "hex": "#F6F1DE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F7.03.86",
+    "rgb": "rgb(237, 232, 221)",
+    "hex": "#EDE8DD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.06.86",
+    "rgb": "rgb(244, 233, 214)",
+    "hex": "#F4E9D6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H2.03.90",
+    "rgb": "rgb(242, 241, 229)",
+    "hex": "#F2F1E5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "GN.03.86",
+    "rgb": "rgb(240, 237, 228)",
+    "hex": "#F0EDE4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "GN.01.88",
+    "rgb": "rgb(241, 240, 232)",
+    "hex": "#F1F0E8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "GN.02.86",
+    "rgb": "rgb(236, 233, 224)",
+    "hex": "#ECE9E0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F8.07.85",
+    "rgb": "rgb(241, 231, 211)",
+    "hex": "#F1E7D3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F9.04.83",
+    "rgb": "rgb(231, 225, 212)",
+    "hex": "#E7E1D4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "FN.01.81",
+    "rgb": "rgb(222, 220, 215)",
+    "hex": "#DEDCD7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.07.82",
+    "rgb": "rgb(236, 223, 202)",
+    "hex": "#ECDFCA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F9.06.81",
+    "rgb": "rgb(225, 218, 202)",
+    "hex": "#E1DACA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "FN.02.77",
+    "rgb": "rgb(206, 204, 195)",
+    "hex": "#CECCC3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F3.11.77",
+    "rgb": "rgb(223, 204, 177)",
+    "hex": "#DFCCB1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.06.78",
+    "rgb": "rgb(221, 211, 194)",
+    "hex": "#DDD3C2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.05.70",
+    "rgb": "rgb(196, 189, 176)",
+    "hex": "#C4BDB0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F3.13.73",
+    "rgb": "rgb(217, 195, 164)",
+    "hex": "#D9C3A4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F4.10.70",
+    "rgb": "rgb(204, 189, 166)",
+    "hex": "#CCBDA6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.06.69",
+    "rgb": "rgb(193, 184, 168)",
+    "hex": "#C1B8A8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F0.20.61",
+    "rgb": "rgb(189, 159, 123)",
+    "hex": "#BD9F7B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F2.16.54",
+    "rgb": "rgb(167, 146, 120)",
+    "hex": "#A79278",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F5.09.61",
+    "rgb": "rgb(175, 164, 144)",
+    "hex": "#AFA490",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F1.35.35",
+    "rgb": "rgb(125, 98, 59)",
+    "hex": "#7D623B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F0.14.45",
+    "rgb": "rgb(139, 122, 102)",
+    "hex": "#8B7A66",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F6.08.48",
+    "rgb": "rgb(138, 131, 118)",
+    "hex": "#8A8376",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F1.30.26",
+    "rgb": "rgb(99, 79, 53)",
+    "hex": "#634F35",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F4.16.22",
+    "rgb": "rgb(82, 72, 59)",
+    "hex": "#52483B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F1.03.27",
+    "rgb": "rgb(83, 80, 77)",
+    "hex": "#53504D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G8.46.57",
+    "rgb": "rgb(176, 153, 63)",
+    "hex": "#B0993F",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H2.50.50",
+    "rgb": "rgb(136, 140, 41)",
+    "hex": "#888C29",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H7.21.43",
+    "rgb": "rgb(119, 123, 91)",
+    "hex": "#777B5B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G1.61.63",
+    "rgb": "rgb(196, 169, 27)",
+    "hex": "#C4A91B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H2.50.60",
+    "rgb": "rgb(164, 169, 58)",
+    "hex": "#A4A93A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H6.20.49",
+    "rgb": "rgb(131, 138, 101)",
+    "hex": "#838A65",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.60.70",
+    "rgb": "rgb(224, 186, 37)",
+    "hex": "#E0BA25",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H1.42.68",
+    "rgb": "rgb(185, 187, 88)",
+    "hex": "#B9BB58",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H7.26.62",
+    "rgb": "rgb(163, 172, 116)",
+    "hex": "#A3AC74",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G2.44.79",
+    "rgb": "rgb(243, 209, 91)",
+    "hex": "#F3D15B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G7.42.70",
+    "rgb": "rgb(204, 196, 90)",
+    "hex": "#CCC45A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H4.16.70",
+    "rgb": "rgb(190, 193, 152)",
+    "hex": "#BEC198",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G2.30.81",
+    "rgb": "rgb(239, 216, 134)",
+    "hex": "#EFD886",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H0.27.81",
+    "rgb": "rgb(224, 221, 144)",
+    "hex": "#E0DD90",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H3.12.78",
+    "rgb": "rgb(213, 214, 181)",
+    "hex": "#D5D6B5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G4.15.84",
+    "rgb": "rgb(241, 228, 184)",
+    "hex": "#F1E4B8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H1.18.84",
+    "rgb": "rgb(232, 229, 174)",
+    "hex": "#E8E5AE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H7.09.86",
+    "rgb": "rgb(230, 234, 203)",
+    "hex": "#E6EACB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H2.07.87",
+    "rgb": "rgb(238, 237, 213)",
+    "hex": "#EEEDD5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H1.12.86",
+    "rgb": "rgb(237, 233, 197)",
+    "hex": "#EDE9C5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H7.06.86",
+    "rgb": "rgb(231, 231, 209)",
+    "hex": "#E7E7D1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "GN.03.87",
+    "rgb": "rgb(240, 238, 229)",
+    "hex": "#F0EEE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H2.04.88",
+    "rgb": "rgb(240, 240, 224)",
+    "hex": "#F0F0E0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H4.06.85",
+    "rgb": "rgb(233, 234, 215)",
+    "hex": "#E9EAD7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "GN.02.90",
+    "rgb": "rgb(246, 242, 229)",
+    "hex": "#F6F2E5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "HN.02.88",
+    "rgb": "rgb(238, 237, 229)",
+    "hex": "#EEEDE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "HN.02.85",
+    "rgb": "rgb(231, 230, 221)",
+    "hex": "#E7E6DD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.04.81",
+    "rgb": "rgb(227, 221, 207)",
+    "hex": "#E3DDCF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G4.05.81",
+    "rgb": "rgb(222, 218, 203)",
+    "hex": "#DEDACB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "HN.02.82",
+    "rgb": "rgb(222, 221, 211)",
+    "hex": "#DEDDD3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G3.07.81",
+    "rgb": "rgb(232, 225, 203)",
+    "hex": "#E8E1CB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.05.75",
+    "rgb": "rgb(211, 205, 190)",
+    "hex": "#D3CDBE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "HN.02.77",
+    "rgb": "rgb(211, 211, 203)",
+    "hex": "#D3D3CB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G1.13.79",
+    "rgb": "rgb(230, 217, 183)",
+    "hex": "#E6D9B7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G5.07.73",
+    "rgb": "rgb(203, 197, 177)",
+    "hex": "#CBC5B1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H3.04.72",
+    "rgb": "rgb(192, 193, 181)",
+    "hex": "#C0C1B5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F9.15.75",
+    "rgb": "rgb(219, 202, 164)",
+    "hex": "#DBCAA4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G4.10.60",
+    "rgb": "rgb(170, 164, 143)",
+    "hex": "#AAA48F",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H0.04.65",
+    "rgb": "rgb(178, 177, 165)",
+    "hex": "#B2B1A5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "F9.20.61",
+    "rgb": "rgb(182, 163, 121)",
+    "hex": "#B6A379",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G5.14.50",
+    "rgb": "rgb(145, 138, 112)",
+    "hex": "#918A70",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H1.05.54",
+    "rgb": "rgb(148, 148, 136)",
+    "hex": "#949488",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.20.49",
+    "rgb": "rgb(147, 133, 100)",
+    "hex": "#938564",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G5.19.40",
+    "rgb": "rgb(120, 114, 86)",
+    "hex": "#787256",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H1.09.41",
+    "rgb": "rgb(116, 114, 100)",
+    "hex": "#747264",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G0.20.30",
+    "rgb": "rgb(98, 88, 65)",
+    "hex": "#625841",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "G5.30.26",
+    "rgb": "rgb(90, 83, 53)",
+    "hex": "#5A5335",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H7.06.25",
+    "rgb": "rgb(76, 78, 72)",
+    "hex": "#4C4E48",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J8.38.37",
+    "rgb": "rgb(82, 113, 67)",
+    "hex": "#527143",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L0.36.25",
+    "rgb": "rgb(50, 88, 61)",
+    "hex": "#32583D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L8.43.24",
+    "rgb": "rgb(25, 86, 62)",
+    "hex": "#19563E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J2.51.45",
+    "rgb": "rgb(100, 134, 55)",
+    "hex": "#648637",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.46.38",
+    "rgb": "rgb(52, 121, 77)",
+    "hex": "#34794D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.54.44",
+    "rgb": "rgb(35, 142, 82)",
+    "hex": "#238E52",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.30.60",
+    "rgb": "rgb(149, 169, 105)",
+    "hex": "#95A969",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K5.29.61",
+    "rgb": "rgb(126, 177, 126)",
+    "hex": "#7EB17E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.38.56",
+    "rgb": "rgb(87, 169, 114)",
+    "hex": "#57A972",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J3.23.69",
+    "rgb": "rgb(170, 192, 137)",
+    "hex": "#AAC089",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K6.18.72",
+    "rgb": "rgb(165, 206, 167)",
+    "hex": "#A5CEA7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.19.68",
+    "rgb": "rgb(147, 193, 161)",
+    "hex": "#93C1A1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J4.18.75",
+    "rgb": "rgb(191, 209, 163)",
+    "hex": "#BFD1A3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K5.14.77",
+    "rgb": "rgb(186, 217, 184)",
+    "hex": "#BAD9B8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.10.78",
+    "rgb": "rgb(190, 218, 196)",
+    "hex": "#BEDAC4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J3.13.81",
+    "rgb": "rgb(210, 224, 187)",
+    "hex": "#D2E0BB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K6.10.81",
+    "rgb": "rgb(204, 227, 201)",
+    "hex": "#CCE3C9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K9.07.82",
+    "rgb": "rgb(208, 228, 210)",
+    "hex": "#D0E4D2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J3.07.86",
+    "rgb": "rgb(229, 235, 213)",
+    "hex": "#E5EBD5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K5.05.86",
+    "rgb": "rgb(224, 236, 221)",
+    "hex": "#E0ECDD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.06.86",
+    "rgb": "rgb(218, 237, 220)",
+    "hex": "#DAEDDC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "JN.02.86",
+    "rgb": "rgb(231, 234, 224)",
+    "hex": "#E7EAE0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L1.03.86",
+    "rgb": "rgb(230, 234, 228)",
+    "hex": "#E6EAE4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L2.03.87",
+    "rgb": "rgb(229, 238, 228)",
+    "hex": "#E5EEE4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "JN.00.88",
+    "rgb": "rgb(238, 239, 234)",
+    "hex": "#EEEFEA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "JN.00.87",
+    "rgb": "rgb(238, 239, 232)",
+    "hex": "#EEEFE8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.00.86",
+    "rgb": "rgb(231, 234, 230)",
+    "hex": "#E7EAE6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "KN.01.85",
+    "rgb": "rgb(230, 233, 227)",
+    "hex": "#E6E9E3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.00.87",
+    "rgb": "rgb(236, 237, 231)",
+    "hex": "#ECEDE7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.01.82",
+    "rgb": "rgb(213, 218, 213)",
+    "hex": "#D5DAD5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K0.03.86",
+    "rgb": "rgb(227, 233, 225)",
+    "hex": "#E3E9E1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "JN.02.82",
+    "rgb": "rgb(220, 223, 216)",
+    "hex": "#DCDFD8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.02.77",
+    "rgb": "rgb(205, 212, 206)",
+    "hex": "#CDD4CE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "H6.05.78",
+    "rgb": "rgb(208, 212, 195)",
+    "hex": "#D0D4C3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J5.03.71",
+    "rgb": "rgb(189, 195, 185)",
+    "hex": "#BDC3B9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.02.67",
+    "rgb": "rgb(181, 187, 181)",
+    "hex": "#B5BBB5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.10.60",
+    "rgb": "rgb(163, 167, 147)",
+    "hex": "#A3A793",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.05.65",
+    "rgb": "rgb(175, 179, 165)",
+    "hex": "#AFB3A5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L9.03.61",
+    "rgb": "rgb(157, 165, 160)",
+    "hex": "#9DA5A0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.10.50",
+    "rgb": "rgb(133, 138, 119)",
+    "hex": "#858A77",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K0.05.47",
+    "rgb": "rgb(123, 129, 120)",
+    "hex": "#7B8178",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.02.47",
+    "rgb": "rgb(127, 132, 127)",
+    "hex": "#7F847F",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.10.30",
+    "rgb": "rgb(87, 90, 76)",
+    "hex": "#575A4C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L0.05.35",
+    "rgb": "rgb(97, 103, 96)",
+    "hex": "#616760",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.02.37",
+    "rgb": "rgb(100, 105, 103)",
+    "hex": "#646967",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "J0.15.25",
+    "rgb": "rgb(79, 83, 66)",
+    "hex": "#4F5342",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "K2.16.16",
+    "rgb": "rgb(56, 65, 55)",
+    "hex": "#384137",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "LN.02.27",
+    "rgb": "rgb(79, 81, 77)",
+    "hex": "#4F514D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N1.29.19",
+    "rgb": "rgb(28, 71, 65)",
+    "hex": "#1C4741",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N5.48.17",
+    "rgb": "rgb(0, 70, 65)",
+    "hex": "#004641",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q0.50.30",
+    "rgb": "rgb(0, 104, 114)",
+    "hex": "#006872",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "M3.18.38",
+    "rgb": "rgb(81, 115, 103)",
+    "hex": "#517367",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N4.50.33",
+    "rgb": "rgb(0, 112, 103)",
+    "hex": "#007067",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q0.40.50",
+    "rgb": "rgb(0, 152, 164)",
+    "hex": "#0098A4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L8.20.50",
+    "rgb": "rgb(100, 144, 122)",
+    "hex": "#64907A",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N7.49.44",
+    "rgb": "rgb(0, 140, 134)",
+    "hex": "#008C86",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P7.25.61",
+    "rgb": "rgb(99, 179, 185)",
+    "hex": "#63B3B9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L7.13.61",
+    "rgb": "rgb(140, 172, 155)",
+    "hex": "#8CAC9B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N8.20.60",
+    "rgb": "rgb(109, 176, 172)",
+    "hex": "#6DB0AC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P6.17.72",
+    "rgb": "rgb(144, 204, 208)",
+    "hex": "#90CCD0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L8.06.70",
+    "rgb": "rgb(175, 195, 185)",
+    "hex": "#AFC3B9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P1.12.73",
+    "rgb": "rgb(161, 204, 202)",
+    "hex": "#A1CCCA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P6.12.76",
+    "rgb": "rgb(172, 214, 216)",
+    "hex": "#ACD6D8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L0.04.78",
+    "rgb": "rgb(205, 216, 205)",
+    "hex": "#CDD8CD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P0.08.82",
+    "rgb": "rgb(195, 227, 223)",
+    "hex": "#C3E3DF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P6.07.81",
+    "rgb": "rgb(198, 225, 225)",
+    "hex": "#C6E1E1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "L0.03.86",
+    "rgb": "rgb(229, 234, 229)",
+    "hex": "#E5EAE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N9.04.86",
+    "rgb": "rgb(221, 237, 234)",
+    "hex": "#DDEDEA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P4.04.86",
+    "rgb": "rgb(220, 237, 236)",
+    "hex": "#DCEDEC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "MN.01.87",
+    "rgb": "rgb(229, 233, 228)",
+    "hex": "#E5E9E4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "M0.03.87",
+    "rgb": "rgb(226, 236, 230)",
+    "hex": "#E2ECE6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "M3.03.85",
+    "rgb": "rgb(222, 235, 229)",
+    "hex": "#DEEBE5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "MN.01.86",
+    "rgb": "rgb(231, 234, 228)",
+    "hex": "#E7EAE4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "MN.00.86",
+    "rgb": "rgb(230, 233, 230)",
+    "hex": "#E6E9E6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "QN.01.83",
+    "rgb": "rgb(219, 225, 225)",
+    "hex": "#DBE1E1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "NN.02.81",
+    "rgb": "rgb(213, 221, 216)",
+    "hex": "#D5DDD8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "PN.00.81",
+    "rgb": "rgb(214, 218, 215)",
+    "hex": "#D6DAD7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "QN.02.82",
+    "rgb": "rgb(219, 224, 224)",
+    "hex": "#DBE0E0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N0.03.77",
+    "rgb": "rgb(198, 209, 205)",
+    "hex": "#C6D1CD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "NN.00.76",
+    "rgb": "rgb(201, 203, 201)",
+    "hex": "#C9CBC9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "RN.02.77",
+    "rgb": "rgb(201, 209, 210)",
+    "hex": "#C9D1D2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N0.05.65",
+    "rgb": "rgb(169, 183, 179)",
+    "hex": "#A9B7B3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "MN.00.70",
+    "rgb": "rgb(184, 187, 185)",
+    "hex": "#B8BBB9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q5.04.72",
+    "rgb": "rgb(183, 195, 197)",
+    "hex": "#B7C3C5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N1.06.61",
+    "rgb": "rgb(152, 169, 164)",
+    "hex": "#98A9A4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "RN.01.61",
+    "rgb": "rgb(162, 165, 165)",
+    "hex": "#A2A5A5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "R4.05.62",
+    "rgb": "rgb(157, 170, 174)",
+    "hex": "#9DAAAE",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "N1.09.46",
+    "rgb": "rgb(109, 131, 125)",
+    "hex": "#6D837D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "NN.01.54",
+    "rgb": "rgb(143, 147, 145)",
+    "hex": "#8F9391",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "R6.07.52",
+    "rgb": "rgb(130, 144, 150)",
+    "hex": "#829096",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "P0.10.40",
+    "rgb": "rgb(98, 119, 117)",
+    "hex": "#627775",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "RN.01.38",
+    "rgb": "rgb(103, 106, 107)",
+    "hex": "#676A6B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "R6.05.31",
+    "rgb": "rgb(85, 92, 94)",
+    "hex": "#555C5E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "M9.18.13",
+    "rgb": "rgb(45, 61, 57)",
+    "hex": "#2D3D39",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.02.28",
+    "rgb": "rgb(80, 83, 84)",
+    "hex": "#505354",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.01.18",
+    "rgb": "rgb(60, 62, 62)",
+    "hex": "#3C3E3E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q8.38.32",
+    "rgb": "rgb(19, 103, 119)",
+    "hex": "#136777",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S6.30.20",
+    "rgb": "rgb(37, 72, 92)",
+    "hex": "#25485C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T3.32.21",
+    "rgb": "rgb(39, 76, 104)",
+    "hex": "#274C68",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q9.33.43",
+    "rgb": "rgb(51, 129, 147)",
+    "hex": "#338193",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S7.42.25",
+    "rgb": "rgb(0, 84, 118)",
+    "hex": "#005476",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.36.27",
+    "rgb": "rgb(29, 86, 124)",
+    "hex": "#1D567C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q9.28.53",
+    "rgb": "rgb(81, 155, 173)",
+    "hex": "#519BAD",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S9.30.40",
+    "rgb": "rgb(69, 118, 151)",
+    "hex": "#457697",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.27.36",
+    "rgb": "rgb(68, 106, 139)",
+    "hex": "#446A8B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q9.19.65",
+    "rgb": "rgb(131, 184, 197)",
+    "hex": "#83B8C5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S6.27.56",
+    "rgb": "rgb(103, 160, 193)",
+    "hex": "#67A0C1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T3.25.51",
+    "rgb": "rgb(103, 144, 179)",
+    "hex": "#6790B3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q9.12.76",
+    "rgb": "rgb(176, 211, 219)",
+    "hex": "#B0D3DB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S5.24.64",
+    "rgb": "rgb(127, 183, 214)",
+    "hex": "#7FB7D6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.16.66",
+    "rgb": "rgb(155, 182, 209)",
+    "hex": "#9BB6D1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q6.09.81",
+    "rgb": "rgb(197, 228, 233)",
+    "hex": "#C5E4E9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S4.14.76",
+    "rgb": "rgb(177, 210, 230)",
+    "hex": "#B1D2E6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.08.76",
+    "rgb": "rgb(194, 208, 223)",
+    "hex": "#C2D0DF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Q0.05.84",
+    "rgb": "rgb(214, 232, 232)",
+    "hex": "#D6E8E8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S1.09.81",
+    "rgb": "rgb(201, 222, 233)",
+    "hex": "#C9DEE9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.05.83",
+    "rgb": "rgb(216, 224, 233)",
+    "hex": "#D8E0E9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "RN.01.85",
+    "rgb": "rgb(226, 231, 231)",
+    "hex": "#E2E7E7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.02.85",
+    "rgb": "rgb(225, 231, 234)",
+    "hex": "#E1E7EA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S9.03.81",
+    "rgb": "rgb(215, 221, 225)",
+    "hex": "#D7DDE1",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.00.87",
+    "rgb": "rgb(232, 234, 233)",
+    "hex": "#E8EAE9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.01.86",
+    "rgb": "rgb(232, 234, 233)",
+    "hex": "#E8EAE9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "TN.02.84",
+    "rgb": "rgb(224, 228, 232)",
+    "hex": "#E0E4E8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "RN.01.82",
+    "rgb": "rgb(217, 222, 223)",
+    "hex": "#D9DEDF",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.00.81",
+    "rgb": "rgb(218, 218, 217)",
+    "hex": "#DADAD9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "TN.02.82",
+    "rgb": "rgb(218, 224, 226)",
+    "hex": "#DAE0E2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S2.04.76",
+    "rgb": "rgb(199, 208, 212)",
+    "hex": "#C7D0D4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "SN.02.77",
+    "rgb": "rgb(205, 211, 213)",
+    "hex": "#CDD3D5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "TN.01.71",
+    "rgb": "rgb(189, 191, 192)",
+    "hex": "#BDBFC0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S0.05.65",
+    "rgb": "rgb(167, 177, 182)",
+    "hex": "#A7B1B6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S9.06.72",
+    "rgb": "rgb(184, 196, 204)",
+    "hex": "#B8C4CC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "TN.01.65",
+    "rgb": "rgb(175, 177, 179)",
+    "hex": "#AFB1B3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S2.07.58",
+    "rgb": "rgb(143, 158, 165)",
+    "hex": "#8F9EA5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T0.10.60",
+    "rgb": "rgb(149, 167, 180)",
+    "hex": "#95A7B4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T4.04.55",
+    "rgb": "rgb(144, 150, 156)",
+    "hex": "#90969C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S0.10.50",
+    "rgb": "rgb(124, 141, 149)",
+    "hex": "#7C8D95",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T0.10.50",
+    "rgb": "rgb(126, 141, 153)",
+    "hex": "#7E8D99",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T5.06.44",
+    "rgb": "rgb(115, 123, 132)",
+    "hex": "#737B84",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S2.13.39",
+    "rgb": "rgb(94, 113, 123)",
+    "hex": "#5E717B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T0.11.31",
+    "rgb": "rgb(78, 91, 102)",
+    "hex": "#4E5B66",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T8.03.26",
+    "rgb": "rgb(77, 79, 82)",
+    "hex": "#4D4F52",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "S0.20.21",
+    "rgb": "rgb(54, 74, 85)",
+    "hex": "#364A55",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T0.10.20",
+    "rgb": "rgb(61, 69, 77)",
+    "hex": "#3D454D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "T3.04.12",
+    "rgb": "rgb(52, 54, 57)",
+    "hex": "#343639",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "V3.34.18",
+    "rgb": "rgb(51, 61, 107)",
+    "hex": "#333D6B",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "X0.16.24",
+    "rgb": "rgb(85, 69, 94)",
+    "hex": "#55455E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "V7.11.16",
+    "rgb": "rgb(60, 58, 72)",
+    "hex": "#3C3A48",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "U7.27.36",
+    "rgb": "rgb(84, 104, 148)",
+    "hex": "#546894",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "X0.22.27",
+    "rgb": "rgb(98, 75, 110)",
+    "hex": "#624B6E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W0.10.30",
+    "rgb": "rgb(88, 85, 104)",
+    "hex": "#585568",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "U6.17.56",
+    "rgb": "rgb(137, 152, 188)",
+    "hex": "#8998BC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "X0.16.43",
+    "rgb": "rgb(134, 112, 145)",
+    "hex": "#867091",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "V8.11.39",
+    "rgb": "rgb(111, 108, 129)",
+    "hex": "#6F6C81",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "U6.11.65",
+    "rgb": "rgb(166, 175, 200)",
+    "hex": "#A6AFC8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W9.10.56",
+    "rgb": "rgb(164, 147, 172)",
+    "hex": "#A493AC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W3.07.55",
+    "rgb": "rgb(154, 149, 166)",
+    "hex": "#9A95A6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "U6.06.73",
+    "rgb": "rgb(194, 199, 214)",
+    "hex": "#C2C7D6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "X0.06.70",
+    "rgb": "rgb(198, 185, 202)",
+    "hex": "#C6B9CA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W2.04.69",
+    "rgb": "rgb(190, 185, 197)",
+    "hex": "#BEB9C5",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "U0.07.76",
+    "rgb": "rgb(207, 215, 227)",
+    "hex": "#CFD7E3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "X0.03.78",
+    "rgb": "rgb(216, 208, 217)",
+    "hex": "#D8D0D9",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "VN.02.77",
+    "rgb": "rgb(209, 209, 214)",
+    "hex": "#D1D1D6",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "UN.03.83",
+    "rgb": "rgb(223, 226, 231)",
+    "hex": "#DFE2E7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "WN.01.80",
+    "rgb": "rgb(224, 221, 224)",
+    "hex": "#E0DDE0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "VN.02.82",
+    "rgb": "rgb(223, 221, 226)",
+    "hex": "#DFDDE2",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "UN.01.85",
+    "rgb": "rgb(231, 233, 235)",
+    "hex": "#E7E9EB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "XN.00.87",
+    "rgb": "rgb(237, 234, 235)",
+    "hex": "#EDEAEB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "VN.01.86",
+    "rgb": "rgb(236, 234, 237)",
+    "hex": "#ECEAED",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "UN.02.88",
+    "rgb": "rgb(232, 234, 235)",
+    "hex": "#E8EAEB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ZN.00.81",
+    "rgb": "rgb(223, 219, 218)",
+    "hex": "#DFDBDA",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.01.87",
+    "rgb": "rgb(232, 232, 228)",
+    "hex": "#E8E8E4",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "UN.01.81",
+    "rgb": "rgb(218, 219, 220)",
+    "hex": "#DADBDC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ZN.02.80",
+    "rgb": "rgb(227, 219, 220)",
+    "hex": "#E3DBDC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.81",
+    "rgb": "rgb(217, 218, 216)",
+    "hex": "#D9DAD8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "UN.02.76",
+    "rgb": "rgb(204, 206, 211)",
+    "hex": "#CCCED3",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "AN.02.77",
+    "rgb": "rgb(219, 207, 208)",
+    "hex": "#DBCFD0",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.76",
+    "rgb": "rgb(203, 204, 203)",
+    "hex": "#CBCCCB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "WN.02.68",
+    "rgb": "rgb(184, 181, 188)",
+    "hex": "#B8B5BC",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Z3.04.68",
+    "rgb": "rgb(195, 179, 184)",
+    "hex": "#C3B3B8",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.69",
+    "rgb": "rgb(188, 189, 187)",
+    "hex": "#BCBDBB",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W2.04.59",
+    "rgb": "rgb(160, 157, 167)",
+    "hex": "#A09DA7",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Y6.05.52",
+    "rgb": "rgb(154, 139, 146)",
+    "hex": "#9A8B92",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.58",
+    "rgb": "rgb(158, 159, 158)",
+    "hex": "#9E9F9E",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W2.05.49",
+    "rgb": "rgb(138, 134, 146)",
+    "hex": "#8A8692",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Y7.06.44",
+    "rgb": "rgb(132, 116, 124)",
+    "hex": "#84747C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.49",
+    "rgb": "rgb(133, 133, 133)",
+    "hex": "#858585",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W7.07.34",
+    "rgb": "rgb(103, 95, 109)",
+    "hex": "#675F6D",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Y6.08.34",
+    "rgb": "rgb(112, 95, 104)",
+    "hex": "#705F68",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.33",
+    "rgb": "rgb(97, 97, 96)",
+    "hex": "#616160",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "W3.13.20",
+    "rgb": "rgb(72, 66, 83)",
+    "hex": "#484253",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "Y7.12.21",
+    "rgb": "rgb(84, 65, 76)",
+    "hex": "#54414C",
+    "class": "color-box-content js-color-box-content"
+  },
+  {
+    "code": "ON.00.10",
+    "rgb": "rgb(52, 51, 51)",
+    "hex": "#343333",
+    "class": "color-box-content js-color-box-content"
+  }
+]
