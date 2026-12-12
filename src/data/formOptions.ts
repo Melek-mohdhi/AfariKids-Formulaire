@@ -68,7 +68,7 @@ export const MONTAGE_OPTIONS = [
 ] as const;
 
 export const WEBHOOK_URL =
-  'https://n8n-fly-misty-river-5952.fly.dev/webhook/86208c28-4c15-431f-bc24-91c99f5f19a7';
+  'https://client-n8n.fly.dev/webhook/melekafari';
 
 /**
  * Calcule les frais de livraison en fonction de la ville, de l'étage et de l'option montage.
