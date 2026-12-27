@@ -85,6 +85,15 @@ function getProductRef(index: number): string {
   return ref;
 }
 
+const PRODUCT_COLOR_PATTERN =
+  /(?<![\p{L}])(bois\s+et\s+blanc|blanc\s+et\s+bois|blanc\s+uni|bois\s+claire?|bois\s+teint[eé]|bois\s+naturel|ch[eéê]ne|blanc|bois)(?![\p{L}])/giu;
+
+function extractColorFromProductName(productName: string): string {
+  const matches = [...productName.matchAll(PRODUCT_COLOR_PATTERN)];
+  if (matches.length === 0) return '';
+  return matches[matches.length - 1][1].toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
 // ---------- App ----------
 export default function App() {
   const [form, setForm] = useState<OrderFormData>(INITIAL_FORM);
@@ -274,7 +283,10 @@ export default function App() {
       product: item.designation_cmd,
       dimensions: item.dimensions || '',
       note: item.notes_complementaires || '',
-      couleur: item.custom_color || item.couleur_standard || item.finition || '',
+      couleur:
+        item.custom_color ||
+        extractColorFromProductName(item.designation_cmd) ||
+        'standard',
       code_Astral:
         item.code_astral ??
         (item.finition?.match(/Astral\s+[^\s(]+/g)?.join(' + ') || ''),
