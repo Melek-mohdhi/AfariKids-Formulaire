@@ -68,7 +68,7 @@ export const MONTAGE_OPTIONS = [
 ] as const;
 
 export const WEBHOOK_URL =
-  'https://client-n8n.fly.dev/webhook-test/melekafari';
+  'https://client-n8n.fly.dev/webhook/melekafari';
 
 /**
  * Calcule les frais de livraison en fonction de la ville, de l'étage et de l'option montage.
