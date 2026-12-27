@@ -214,6 +214,7 @@ export const OrderSection: React.FC<OrderSectionProps> = ({
     let finalFinition = '';
     let customRgbColor: string | undefined = undefined;
     let standardColor: string | undefined = undefined;
+    let astralCodes: string | undefined = undefined;
 
     if (!isNoDimColorCategory) {
       if (finitionSelect === 'Personnalisée') {
@@ -225,6 +226,7 @@ export const OrderSection: React.FC<OrderSectionProps> = ({
             ? `${finitionCustom.trim()} (${colorsDescriptions})`
             : colorsDescriptions;
           customRgbColor = selectedAstralColors.map(c => c.rgb).join(', ');
+          astralCodes = selectedAstralColors.map(c => `Astral ${c.code}`).join(' + ');
         } else {
           finalFinition = finitionCustom.trim() || 'Personnalisée';
         }
@@ -246,6 +248,7 @@ export const OrderSection: React.FC<OrderSectionProps> = ({
       couleur_standard: standardColor,
       custom_color: customRgbColor,
       custom_colors: selectedAstralColors.map(c => c.hex),
+      code_astral: astralCodes,
       quantite,
       notes_complementaires: notesComplementaires,
       image_url: matchedProduct?.image_url || '',

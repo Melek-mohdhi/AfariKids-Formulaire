@@ -35,6 +35,7 @@ export interface CartItem {
   couleur_standard?: string;
   custom_color?: string;
   custom_colors?: string[];
+  code_astral?: string;
   quantite: number;
   notes_complementaires: string;
   image_url?: string;
@@ -91,4 +92,13 @@ export interface OrderFormData {
   custom_color?: string;
   customcolors?: string[];
   panier_items?: CartItem[];
+  products?: Array<{
+    product: string;
+    dimensions: string;
+    note: string;
+    couleur: string;
+    code_Astral: string;
+    ref: string;
+    url_img: string;
+  }>;
 }

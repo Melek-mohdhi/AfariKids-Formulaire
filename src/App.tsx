@@ -75,6 +75,16 @@ function validate(form: OrderFormData, hasPendingProduct: boolean = false): Reco
   return errors;
 }
 
+function getProductRef(index: number): string {
+  let ref = '';
+  let n = index;
+  do {
+    ref = String.fromCharCode(97 + (n % 26)) + ref;
+    n = Math.floor(n / 26) - 1;
+  } while (n >= 0);
+  return ref;
+}
+
 // ---------- App ----------
 export default function App() {
   const [form, setForm] = useState<OrderFormData>(INITIAL_FORM);
@@ -260,6 +270,18 @@ export default function App() {
       Money_avance = 'compte de poste';
     }
 
+    const products = form.panier.map((item, index) => ({
+      product: item.designation_cmd,
+      dimensions: item.dimensions || '',
+      note: item.notes_complementaires || '',
+      couleur: item.custom_color || item.couleur_standard || item.finition || '',
+      code_Astral:
+        item.code_astral ??
+        (item.finition?.match(/Astral\s+[^\s(]+/g)?.join(' + ') || ''),
+      ref: getProductRef(index),
+      url_img: itemImages[index] || '',
+    }));
+
     const payload = {
       ...form,
       type_paiement,
@@ -277,6 +299,7 @@ export default function App() {
       custom_color: customcolor,
       customcolors: customColors,
       panier_items: form.panier,
+      products,
       designation_totale,
       designation_total: designation_totale,
       designation_cmd: designation_totale,
